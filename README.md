@@ -2,7 +2,7 @@
 
 ### 🚀 Product Engineer
 
-I'm a Product Engineer with **2.5+ years** of startup experience building scalable web applications and enterprise HR Tech products. Passionate about delivering intuitive, high-performance solutions that bridge complex business requirements with exceptional user experiences.
+I'm a Product Engineer with **3 years** of experience building scalable web applications and enterprise HR Tech products. Passionate about delivering intuitive, high-performance solutions that bridge complex business requirements with exceptional user experiences.
 
 - 🔭 Currently building enterprise HR applications at **Chillsoft.io**
 - 💼 2.5+ Years of Product Development Experience
