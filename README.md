@@ -8,7 +8,7 @@ I'm a Product Engineer with **3 years** of experience building scalable web appl
 - 💼 3 Years of Product Development Experience
 - 💬 Ask me about **React.js, JavaScript, SQL Server, REST APIs, Material UI**
 - 📫 Reach me: **sashisaravan2000@gmail.com**
-- 🌐 Portfolio: [https://sashi-saravan-portfolio.vercel.app/](https://sashi-saravan-sv-portfolio.vercel.app/)
+- 🌐 Portfolio: https://sashi-saravan-sv-portfolio.vercel.app/
 - 💼 LinkedIn: https://linkedin.com/in/sashi-saravan
 ---
 
